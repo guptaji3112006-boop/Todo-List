@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body {
+  /* font-family: "Permanent Marker", cursive; */
+  font-weight: 400;
+  font-style: normal;  
+ background-color: var(--color-blue-100) /* oklch(88.2% 0.059 254.128) */;
+};
+
